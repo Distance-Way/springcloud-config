@@ -1,0 +1,5 @@
+server:
+  port: 3366
+
+config:
+  info: Hello SpringCloud Config! This port is 3366, pulled from GitHub master branch.
